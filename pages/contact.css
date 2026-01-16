@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(image/bac3.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #454343;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    min-height: 100vh;
+    font-family: 'segoe ui',tahome,geneva;
+    
+}
+.contact{
+    width: 100%;
+    height: 100vh;
+    max-width: 900px;
+    padding: 40px 20px;
+    border-radius: 15px;
+    text-align: center;
+    background-color:rgba(0, 0, 0, 0.3);
+    min-height: 100vh;
+
+
+    
+}
+.title{
+    font-size: 3em;
+    margin-bottom: 10px;
+    font-family: 'Aref Ruqaa',serif;
+    color:#ffffff;
+    text-shadow: 2px 4px 10px rgpa(0,0,0,0.5);
+    
+
+}
+.description{
+    font-size: 1.6em;
+    margin-bottom: 40px;
+    color:#f5f5dc ;
+    text-shadow: 1px 2px 5px rgpa(0,0,0,0.5);
+}
+.ss{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 50px;
+}
+.card{
+    width: 100%;
+    max-width: 260px;
+    background-color: rgba(20, 20, 20, 0.6);
+    color: #ffffff;
+    border-radius: 25px;
+    border: 1px solid rgba(229, 182, 64, 0.2);
+    
+}
+.card:hover{
+    background-color: rgb(0, 0, 0,0.8);
+}
+.card h2{
+    font-size: 1.3em; 
+    margin: 15px 0;
+    color: #e5b640;
+    /* font-family: 'aref ruqaa',serif; */
+    
+}
+.card h2 .emoji{
+    display: block;
+    font-size: 2em; 
+    margin-bottom: 10px;
+}
+.card p{
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: #e0e0e0;
+}
+.callus{
+    display:inline-block;
+    color:#e5b640;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px solid #e5b640;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: 0.3c;
+} 
+.callus:hover{
+    background-color: #e5b640;
+    color: black;
+    border-color: #e5b640;
+}
+.home{
+    text-decoration: none;
+    display:inline-block;
+    background-color:  #e5b640;
+    color:#000;
+    padding: 12px 40px;
+    margin-bottom: 20px;
+    border-radius: 50px;
+    font-family: 'Aref Ruqaa',serif;
+    font-size: 1.3em;
+}
+.home:hover{
+    background-color:#fff;
+    transform:scale(1.05);
+}
